@@ -1,3 +1,12 @@
 {
-  "sources": []
+  "sources": [
+    {
+      "name": "TunFlix (تونسي وعربي)",
+      "type": "tunflix",
+      "baseUrl": "https://tunflix-tv.vercel.app",
+      "blogUrl": "https://ttunflix.blogspot.com",
+      "watchBlogUrl": "https://tunflixmovie.blogspot.com",
+      "onlyArabicTunisian": true
+    }
+  ]
 }
