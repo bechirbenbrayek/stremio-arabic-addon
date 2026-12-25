@@ -1,0 +1,17 @@
+{
+  "name": "stremio-arabic-addon",
+  "version": "1.0.0",
+  "description": "Stremio addon for Arabic movie and series websites, deployed on Vercel",
+  "main": "api/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node api/index.js",
+    "dev": "node api/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "node-html-parser": "^6.1.13"
+  }
+}
