@@ -1,0 +1,85 @@
+{
+  "_comment": "Explicitly approved Tunisian exceptions. Each postId below is a verified Tunisian production (approved by the project owner during Phase 0/Phase 1) even though the Blogger post carries no Tunisian category label (تونسي / q تونسي) and no data-country=\"tn\" attribute. Matching is by immutable Blogger postId ONLY, never by title or URL similarity. Do NOT broaden this list by Ramadan label or title matching; add an entry only with an explicitly approved postId and its canonical URL. canonicalUrl and title are documentation for reviewers and are not used for matching.",
+  "exceptions": [
+    {
+      "postId": "5493260131270921368",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/03/matbaa-2026.html",
+      "title": "مسلسل المطبعة Matbaa 2026"
+    },
+    {
+      "postId": "8931204566932389391",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/2026-el-khottaifa.html",
+      "title": "مسلسل الخطيفة (2026) El Khottaifa"
+    },
+    {
+      "postId": "4709388156051121242",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/03/doctor-love-2.html",
+      "title": "Doctor Love دكتور حب 2"
+    },
+    {
+      "postId": "8073826385665905153",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/03/arriere-el-godem-2.html",
+      "title": "أريار القدام Arrière el godem 2"
+    },
+    {
+      "postId": "1245445483916735456",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/2026-hathi-akhretha.html",
+      "title": "مسلسل هذي آخرتها (2026) Hathi Akhretha"
+    },
+    {
+      "postId": "9024721169314570150",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/2-serie-sahbek-rajel-2.html",
+      "title": "مسلسل صاحبك راجل 2"
+    },
+    {
+      "postId": "3593595996025615971",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/2026-accident.html",
+      "title": "مسلسل أكسيدون (2026) Accident"
+    },
+    {
+      "postId": "908194760535251093",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/2026-ghaybooba.html",
+      "title": "غيبوبة (2026) Ghaybooba"
+    },
+    {
+      "postId": "3558502397294395349",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/hayet.html",
+      "title": "مسلسل حياة Hayet"
+    },
+    {
+      "postId": "6303464864721243652",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/bab-el-banat.html",
+      "title": "مسلسل باب البنات Bab El Banat"
+    },
+    {
+      "postId": "2884888780266468777",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/clash-2026.html",
+      "title": "مسلسل كلاش Clash 2026"
+    },
+    {
+      "postId": "1217738488968292530",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/2026-el-set-monalisa.html",
+      "title": "الست موناليزا (2026) El Set Monalisa"
+    },
+    {
+      "postId": "2165891207652566922",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2026/02/2026-el-haqq.html",
+      "title": "الحق (2026) El Haqq"
+    },
+    {
+      "postId": "274349612558086419",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2025/03/arriere-el-goddem.html",
+      "title": "أريار القدام 1 Arriére el goddem"
+    },
+    {
+      "postId": "8106680813016913422",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2025/03/oued-el-bey.html",
+      "title": "وادي الباي Oued El Bey"
+    },
+    {
+      "postId": "1133766841577767465",
+      "canonicalUrl": "https://ttunflix.blogspot.com/2025/03/2025-muawiya.html",
+      "title": "معاوية (2025) Muawiya"
+    }
+  ]
+}

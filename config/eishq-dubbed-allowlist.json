@@ -1,0 +1,932 @@
+{
+  "_comment": "Category-verified Turkish Arabic-dubbed series (Eishq / Qissah Eishq). Every slug below was verified on its series page against the exact taxonomy section: مسلسلات تركية مدبلجة (Phase 0.5, revalidated in Phase E0). Add slugs only after the same series-page category verification - never by season label, title suffix, or slug pattern alone. franchise/season were assigned by: slug season number first, then listing season-label ordinal, then title season number. Entries sharing a franchise are season posts of one series. Playback is intentionally not included (postponed). seasonSource records how each season value was established: \"slug\" = explicit season number in the series slug; \"label\" = listing season-label ordinal; \"title\" = explicit title season number; \"inferred-tab-pairing\" = season 1 inferred from the dubbed tab paired with an explicitly season-1 subtitled tab on the same series page (modablaj-susuz-yaz, modablaj-omur-usta); \"assumed-single-season\" = single-season post with no numeric season evidence (aljilani-er-de-01-ep-01). dhat-akhraa-er-s01-ep-01 is season 2 per its series-page tabs (الموسم الثاني مدبلج / الموسم الثاني مترجم), title, and listing label; its legacy slug token s01 was disregarded.",
+  "series": [
+    {
+      "slug": "abwab-alqadar-er-s01-ep-01-oa6e",
+      "title": "مسلسل ابواب القدر مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/abwab-alqadar-er-s01-ep-01-oa6e/",
+      "franchise": "abwab-alqadar",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "abwab-alqadar-er-s02-ep-01",
+      "title": "مسلسل ابواب القدر 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/abwab-alqadar-er-s02-ep-01/",
+      "franchise": "abwab-alqadar",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "adim-farah-ar-s01",
+      "title": "مسلسل اسمي فرح مدبلج للعربية HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/adim-farah-ar-s01/",
+      "franchise": "adim-farah",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "adim-farah-ar-s02",
+      "title": "مسلسل اسمي فرح الموسم 2 مدبلج للعربية HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/adim-farah-ar-s02/",
+      "franchise": "adim-farah",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "aihtimal-hubin-er-de-01-ep-01",
+      "title": "مسلسل احتمال حب مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/aihtimal-hubin-er-de-01-ep-01/",
+      "franchise": "aihtimal-hubin",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "akhi-er-de-01-ep-01",
+      "title": "مسلسل اخي مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/akhi-er-de-01-ep-01/",
+      "franchise": "akhi",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "al-ghorour-mblg-s01",
+      "title": "مسلسل الغرور مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/al-ghorour-mblg-s01/",
+      "franchise": "al-ghorour",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "albarburus-er-s01-ep-01",
+      "title": "مسلسل البربروس مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/albarburus-er-s01-ep-01/",
+      "franchise": "albarburus",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "aleabqariu-er-de-01-ep-01",
+      "title": "مسلسل العبقري مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/aleabqariu-er-de-01-ep-01/",
+      "franchise": "aleabqariu",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "aleayila-ar-s01",
+      "title": "مسلسل العائلة مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/aleayila-ar-s01/",
+      "franchise": "aleayila",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "alfakhu-mdblg-s01",
+      "title": "مسلسل الفخ مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/alfakhu-mdblg-s01/",
+      "franchise": "alfakhu",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "alfakhu-mdblg-s02",
+      "title": "مسلسل الفخ 2 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/alfakhu-mdblg-s02/",
+      "franchise": "alfakhu",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "alghudar-ar-s01-ep-01",
+      "title": "مسلسل غدار مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/alghudar-ar-s01-ep-01/",
+      "franchise": "alghudar",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "alhufra-mdblag-s01",
+      "title": "مسلسل الحفرة مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/alhufra-mdblag-s01/",
+      "franchise": "alhufra",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "aliankisar-re-01-ep-01",
+      "title": "مسلسل الانكسار مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/aliankisar-re-01-ep-01/",
+      "franchise": "aliankisar",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "aljilani-er-de-01-ep-01",
+      "title": "مسلسل الجيلاني مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/aljilani-er-de-01-ep-01/",
+      "franchise": "aljilani",
+      "season": 1,
+      "seasonSource": "assumed-single-season",
+      "country": "عربي"
+    },
+    {
+      "slug": "alkhafaqan-er-de-01-ep-01",
+      "title": "مسلسل الخفقان مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/alkhafaqan-er-de-01-ep-01/",
+      "franchise": "alkhafaqan",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "alkhatu-alfasil-er-de-01-ep-01",
+      "title": "مسلسل الخط الفاصل مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/alkhatu-alfasil-er-de-01-ep-01/",
+      "franchise": "alkhatu-alfasil",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "almadinat-albaeidai-er-01-ep-01",
+      "title": "مسلسل المدينة البعيدة مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/almadinat-albaeidai-er-01-ep-01/",
+      "franchise": "almadinat-albaeidai",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "almalikat-s01",
+      "title": "مسلسل الملكة مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/almalikat-s01/",
+      "franchise": "almalikat",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "almuhtalun-er-01-ep-01",
+      "title": "مسلسل المحتالون مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/almuhtalun-er-01-ep-01/",
+      "franchise": "almuhtalun",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "almusharaduni-er-de-01-ep-01",
+      "title": "مسلسل المشردون مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/almusharaduni-er-de-01-ep-01/",
+      "franchise": "almusharaduni",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "almusharaduni-er-de-02-ep-01",
+      "title": "مسلسل المشردون 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/almusharaduni-er-de-02-ep-01/",
+      "franchise": "almusharaduni",
+      "season": 2,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "alsayf-alakhir-ar-s02-ep-01",
+      "title": "مسلسل الصيف الاخير 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/alsayf-alakhir-ar-s02-ep-01/",
+      "franchise": "son-yaz",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "altahqiq-de-er-01-ep-01",
+      "title": "مسلسل التحقيق مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/altahqiq-de-er-01-ep-01/",
+      "franchise": "altahqiq-de",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "altayba-ar-s01-ep-01",
+      "title": "مسلسل الطيبة مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/altayba-ar-s01-ep-01/",
+      "franchise": "altayba",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "alwarith-er-01-ep-01",
+      "title": "مسلسل الوريث مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/alwarith-er-01-ep-01/",
+      "franchise": "alwarith",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "ana-am-ar-s01-ep-01",
+      "title": "مسلسل انا ام مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/ana-am-ar-s01-ep-01/",
+      "franchise": "ana-am",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "ant-min-ahib-de-er-01-ep-01",
+      "title": "مسلسل انت من احببت مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/ant-min-ahib-de-er-01-ep-01/",
+      "franchise": "ant-min-ahib-de",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "asrar-alluwlu-de-01-ep-01",
+      "title": "مسلسل اسرار اللؤلؤ مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/asrar-alluwlu-de-01-ep-01/",
+      "franchise": "asrar-alluwlu",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "astanbul-alzaalima-s02",
+      "title": "اسطنبول الضالمة (وجع القلب) موسم 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/astanbul-alzaalima-s02/",
+      "franchise": "astanbul-alzaalima",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "balkan-ninnis-m-season-1",
+      "title": "مسلسل تهويدة البلقان مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/balkan-ninnis-m-season-1/",
+      "franchise": "balkan-ninnis",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "bihar-ar-s01-ep-01",
+      "title": "مسلسل باهار مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/bihar-ar-s01-ep-01/",
+      "franchise": "bihar",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "birbirus-s01",
+      "title": "مسلسل خير الدين بربروس مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/birbirus-s01/",
+      "franchise": "birbirus",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "buyuk_selcuklu-mdblg-s01",
+      "title": "مسلسل الب ارسلان مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/buyuk_selcuklu-mdblg-s01/",
+      "franchise": "buyuk_selcuklu",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "buyuk_selcuklu-mdblg-s02",
+      "title": "مسلسل الب ارسلان موسم 2 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/buyuk_selcuklu-mdblg-s02/",
+      "franchise": "buyuk_selcuklu",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "can-kiriklari-s01",
+      "title": "مسلسل عشق منطق انتقام مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/can-kiriklari-s01/",
+      "franchise": "can-kiriklari",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "child-s01",
+      "title": "مسلسل الطفل مدبلج للعربية HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/child-s01/",
+      "franchise": "child",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "dhat-akhraa-er-s01-ep-01",
+      "title": "مسلسل ذات اخرى 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/dhat-akhraa-er-s01-ep-01/",
+      "franchise": "dhat-akhraa",
+      "season": 2,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "eamil-alhubi-s01",
+      "title": "مسلسل عميل الحب مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/eamil-alhubi-s01/",
+      "franchise": "eamil-alhubi",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "eayilat-shakir-basha-re-01-ep-01",
+      "title": "مسلسل عائلة شاكر باشا مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/eayilat-shakir-basha-re-01-ep-01/",
+      "franchise": "eayilat-shakir-basha",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "eaynak-kalbahr-alaswad-er-01-ep-01",
+      "title": "مسلسل عيناك كالبحر الاسود مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/eaynak-kalbahr-alaswad-er-01-ep-01/",
+      "franchise": "eaynak-kalbahr-alaswad",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "erie-son-yaz-mudblj-s01",
+      "title": "مسلسل الصيف الاخير مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/erie-son-yaz-mudblj-s01/",
+      "franchise": "son-yaz",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "esaret-s01-2",
+      "title": "مسلسل الاسيرة Esaret مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/esaret-s01-2/",
+      "franchise": "esaret",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "fareed-s01",
+      "title": "مسلسل فريد مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/fareed-s01/",
+      "franchise": "fareed",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "fareed-s02",
+      "title": "مسلسل فريد موسم 2 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/fareed-s02/",
+      "franchise": "fareed",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "fi-alsiri-walkhafa-ar-s01-eb-01",
+      "title": "مسلسل في السر والخفاء مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/fi-alsiri-walkhafa-ar-s01-eb-01/",
+      "franchise": "fi-alsiri-walkhafa",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "fi-alzili-er-01-ep-01",
+      "title": "مسلسل في الظل مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/fi-alzili-er-01-ep-01/",
+      "franchise": "fi-alzili",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "funduq-alahilam-re-01-ep-01",
+      "title": "مسلسل فندق الاحلام مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/funduq-alahilam-re-01-ep-01/",
+      "franchise": "funduq-alahilam",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "hikayat-khayalia-er-de-01-ep-01",
+      "title": "مسلسل حكاية خيالية مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/hikayat-khayalia-er-de-01-ep-01/",
+      "franchise": "hikayat-khayalia",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "hikayat-ruh-er-01-ep-01",
+      "title": "مسلسل حكاية روح مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/hikayat-ruh-er-01-ep-01/",
+      "franchise": "hikayat-ruh",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "hikayat-zawaj-de-01-ep-01",
+      "title": "مسلسل حكاية زواج مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/hikayat-zawaj-de-01-ep-01/",
+      "franchise": "hikayat-zawaj",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "hudutsuz-sevda-er-s01",
+      "title": "مسلسل حب بلا حدود مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/hudutsuz-sevda-er-s01/",
+      "franchise": "hudutsuz-sevda",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "hujrat-waraqat-muqasin-er-s01-ep-01",
+      "title": "مسلسل حجرة ورقة مقص مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/hujrat-waraqat-muqasin-er-s01-ep-01/",
+      "franchise": "hujrat-waraqat-muqasin",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "hulm-asharaf-de-er-01-ep-01",
+      "title": "مسلسل حلم اشرف مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/hulm-asharaf-de-er-01-ep-01/",
+      "franchise": "hulm-asharaf-de",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "if-you-like-too-mdblj-s01",
+      "title": "مسلسل ماذا لو احببت كثيرا مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/if-you-like-too-mdblj-s01/",
+      "franchise": "if-you-like-too-mdblj",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "iistanbul-rasan-ealaa-eaqib-er-de-01-ep-01",
+      "title": "مسلسل إسطنبول رأسا على عقب مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/iistanbul-rasan-ealaa-eaqib-er-de-01-ep-01/",
+      "franchise": "iistanbul-rasan-ealaa-eaqib",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "iki-yabanci-md-s01",
+      "title": "مسلسل شخص اخر مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/iki-yabanci-md-s01/",
+      "franchise": "iki-yabanci-md",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "jalal-aldiyn-k-s01",
+      "title": "مسلسل جلال الدين الخوارزمي مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/jalal-aldiyn-k-s01/",
+      "franchise": "jalal-aldiyn-k",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "kardeslerim-ar-s01",
+      "title": "مسلسل اخوتي مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/kardeslerim-ar-s01/",
+      "franchise": "kardeslerim",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "kardeslerim-ar-s02",
+      "title": "مسلسل اخوتي موسم 2 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/kardeslerim-ar-s02/",
+      "franchise": "kardeslerim",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "kardeslerim-ar-s03",
+      "title": "مسلسل اخوتي موسم 3 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/kardeslerim-ar-s03/",
+      "franchise": "kardeslerim",
+      "season": 3,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "kardeslerim-ar-s04",
+      "title": "مسلسل اخوتي موسم 4 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/kardeslerim-ar-s04/",
+      "franchise": "kardeslerim",
+      "season": 4,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "kizilcik-serbeti-ar-s01",
+      "title": "مسلسل شراب التوت مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/kizilcik-serbeti-ar-s01/",
+      "franchise": "kizilcik-serbeti",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "kizilcik-serbeti-ar-s02",
+      "title": "مسلسل شراب التوت 2 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/kizilcik-serbeti-ar-s02/",
+      "franchise": "kizilcik-serbeti",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "kizilcik-serbeti-ar-s03",
+      "title": "مسلسل شراب التوت 3 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/kizilcik-serbeti-ar-s03/",
+      "franchise": "kizilcik-serbeti",
+      "season": 3,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "kubra-er-s02-ep-01",
+      "title": "مسلسل كوبرا 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/kubra-er-s02-ep-01/",
+      "franchise": "kubra",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "kurulus-osman-m-s05",
+      "title": "مسلسل المؤسس عثمان موسم 5 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/kurulus-osman-m-s05/",
+      "franchise": "kurulus-osman",
+      "season": 5,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "laylaa-er-de-01-ep-01",
+      "title": "مسلسل ليلى مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/laylaa-er-de-01-ep-01/",
+      "franchise": "laylaa",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "luebat-alhazi-s01",
+      "title": "مسلسل لعبة الحظ مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/luebat-alhazi-s01/",
+      "franchise": "luebat-alhazi",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "ma-zilt-fi-17-er-de-01-ep-01",
+      "title": "مسلسل ما زلت في 17 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/ma-zilt-fi-17-er-de-01-ep-01/",
+      "franchise": "ma-zilt-fi-17",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "matahat-alhubi-er-01-ep-01",
+      "title": "مسلسل متاهة الحب مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/matahat-alhubi-er-01-ep-01/",
+      "franchise": "matahat-alhubi",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "miman-kunaa-nahrab-ya-ami-ar-s01-ep-01",
+      "title": "المسلسل التركي ممن كنا نهرب يا امي مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/miman-kunaa-nahrab-ya-ami-ar-s01-ep-01/",
+      "franchise": "miman-kunaa-nahrab-ya-ami",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "min-altaali-er-s01-ep-01",
+      "title": "مسلسل من التالي مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/min-altaali-er-s01-ep-01/",
+      "franchise": "min-altaali",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "modablaj-erkenci-kus-s01",
+      "title": "مسلسل طائر الصباح مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/modablaj-erkenci-kus-s01/",
+      "franchise": "erkenci-kus",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "modablaj-kirli-sepeti",
+      "title": "مسلسل اسرار البيوت مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/modablaj-kirli-sepeti/",
+      "franchise": "kirli-sepeti",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "turkey"
+    },
+    {
+      "slug": "modablaj-omur-usta",
+      "title": "مسلسل الست اومور مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/modablaj-omur-usta/",
+      "franchise": "omur-usta",
+      "season": 1,
+      "seasonSource": "inferred-tab-pairing",
+      "country": "تركيا"
+    },
+    {
+      "slug": "modablaj-susuz-yaz",
+      "title": "مسلسل الاخوة مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/modablaj-susuz-yaz/",
+      "franchise": "susuz-yaz",
+      "season": 1,
+      "seasonSource": "inferred-tab-pairing",
+      "country": "تركيا"
+    },
+    {
+      "slug": "modablaj-yaratilan",
+      "title": "مسلسل المخلوق مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/modablaj-yaratilan/",
+      "franchise": "yaratilan",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "turkey"
+    },
+    {
+      "slug": "muntasaf-allayl-fi-byra-balas-er-de-02-ep-01",
+      "title": "مسلسل منتصف الليل في بيرا بالاس 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/muntasaf-allayl-fi-byra-balas-er-de-02-ep-01/",
+      "franchise": "muntasaf-allayl-fi-byra-balas",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "name-malak-ar-s01",
+      "title": "مسلسل اسمي ملك مدبلج للعربية HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/name-malak-ar-s01/",
+      "franchise": "name-malak",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "niran-alhasad-er-01-ep-01",
+      "title": "مسلسل نيران الحسد مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/niran-alhasad-er-01-ep-01/",
+      "franchise": "niran-alhasad",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "rajul-aleasa-ar-s01-ep-01",
+      "title": "مسلسل رجل العصا مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/rajul-aleasa-ar-s01-ep-01/",
+      "franchise": "rajul-aleasa",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "risalat-wadae-s01",
+      "title": "مسلسل رسالة وداع مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/risalat-wadae-s01/",
+      "franchise": "risalat-wadae",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركية"
+    },
+    {
+      "slug": "sahane-hayatim-ar-s01-klpg",
+      "title": "مسلسل حياتي الرائعة مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/sahane-hayatim-ar-s01-klpg/",
+      "franchise": "sahane-hayatim-ar",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "salah-aldiyn-alaywby-ar-s01-ep-01",
+      "title": "مسلسل صلاح الدين الايوبي مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/salah-aldiyn-alaywby-ar-s01-ep-01/",
+      "franchise": "salah-aldiyn-alaywby",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "sarmasik-zamani-ar-s01-rf1w",
+      "title": "مسلسل اوراق النسيان موسم 1 مدبلج كامل HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/sarmasik-zamani-ar-s01-rf1w/",
+      "franchise": "sarmasik-zamani-ar",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "shamaran-er-01-ep-01",
+      "title": "مسلسل شاهماران مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/shamaran-er-01-ep-01/",
+      "franchise": "shamaran",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "shamaran-er-02-ep-01",
+      "title": "مسلسل شاهماران الموسم 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/shamaran-er-02-ep-01/",
+      "franchise": "shamaran",
+      "season": 2,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "teskilat-ar-s01-ep-01",
+      "title": "مسلسل القلعة (المنظمة) مدبلج للعربية HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/teskilat-ar-s01-ep-01/",
+      "franchise": "teskilat",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "thalath-akhawat-ar-s01-ep-01",
+      "title": "مسلسل ثلاث اخوات مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/thalath-akhawat-ar-s01-ep-01/",
+      "franchise": "thalath-akhawat",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "the-tailor-mdblg-s01",
+      "title": "مسلسل الخياط موسم 1 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/the-tailor-mdblg-s01/",
+      "franchise": "the-tailor",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "the-tailor-mdblg-s02",
+      "title": "مسلسل الخياط موسم 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/the-tailor-mdblg-s02/",
+      "franchise": "the-tailor",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "the-tailor-mdblg-s03",
+      "title": "مسلسل الخياط موسم 3 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/the-tailor-mdblg-s03/",
+      "franchise": "the-tailor",
+      "season": 3,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "wamadha-baed-er-de-01-ep-01",
+      "title": "مسلسل وماذا بعد مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/wamadha-baed-er-de-01-ep-01/",
+      "franchise": "wamadha-baed",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "warud-hamra-er-01-ep-01",
+      "title": "مسلسل ورود حمراء مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/warud-hamra-er-01-ep-01/",
+      "franchise": "warud-hamra",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "warud-hamra-er-02-ep-01",
+      "title": "مسلسل ورود حمراء 2 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/warud-hamra-er-02-ep-01/",
+      "franchise": "warud-hamra",
+      "season": 2,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "warud-wadhunub-er-01-ep-01",
+      "title": "مسلسل ورود وذنوب مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/warud-wadhunub-er-01-ep-01/",
+      "franchise": "warud-wadhunub",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "yargi-arabic-2021-s01-hd",
+      "title": "مسلسل القضاء yargi arabic مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/yargi-arabic-2021-s01-hd/",
+      "franchise": "yargi",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "yargi-arabic-2021-s02",
+      "title": "مسلسل القضاء yargi موسم 2 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/yargi-arabic-2021-s02/",
+      "franchise": "yargi",
+      "season": 2,
+      "seasonSource": "slug",
+      "country": "turkey"
+    },
+    {
+      "slug": "yargi-er-sp3-ep-01",
+      "title": "مسلسل القضاء 3 مدبلج HD",
+      "canonicalUrl": "https://z.eishq.net/video/series/yargi-er-sp3-ep-01/",
+      "franchise": "yargi",
+      "season": 3,
+      "seasonSource": "slug",
+      "country": "تركيا"
+    },
+    {
+      "slug": "yawm-akhar-er-de-01-ep-01",
+      "title": "مسلسل يوم اخر مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/yawm-akhar-er-de-01-ep-01/",
+      "franchise": "yawm-akhar",
+      "season": 1,
+      "seasonSource": "label",
+      "country": "تركيا"
+    },
+    {
+      "slug": "zalim-istanbul-mdblg-s01",
+      "title": "وجع القلب (اسطنبول الضالمة) موسم 1 مدبلج",
+      "canonicalUrl": "https://z.eishq.net/video/series/zalim-istanbul-mdblg-s01/",
+      "franchise": "zalim-istanbul",
+      "season": 1,
+      "seasonSource": "slug",
+      "country": "turkey"
+    }
+  ]
+}
