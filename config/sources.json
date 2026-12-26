@@ -13,6 +13,11 @@
       "name": "Eishq (تركي مدبلج)",
       "type": "eishq",
       "baseUrl": "https://z.eishq.net"
+    },
+    {
+      "name": "Krmzi (تركي مترجم)",
+      "type": "krmzi",
+      "baseUrl": "https://krmzi.org"
     }
   ]
 }

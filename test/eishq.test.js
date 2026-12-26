@@ -580,11 +580,15 @@ describe("addon integration and backward compatibility", () => {
       assert.ok(ids.includes("src0_movies"));
       assert.ok(ids.includes("src0_series"));
       assert.ok(ids.includes("eishq_series_dubbed"));
-      assert.ok(!ids.some((id) => /^src1_/.test(id)), "no positional src1 catalogs");
+      assert.ok(ids.includes("arabic_movies"));
+      assert.ok(ids.includes("arabic_series"));
+      assert.ok(ids.includes("krmzi_series_subtitled"));
+      assert.ok(!ids.some((id) => /^src[12]_/.test(id)), "no positional src1/src2 catalogs");
       const eishqCatalog = manifest.catalogs.find((c) => c.id === "eishq_series_dubbed");
       assert.equal(eishqCatalog.type, "series");
-      assert.equal(eishqCatalog.name, "Turkish Series — Arabic Dubbed | مسلسلات تركية مدبلجة");
-      assert.deepEqual(manifest.idPrefixes, ["src", "demo_", "eishq_"]);
+      assert.equal(eishqCatalog.name, "مسلسلات تركية مدبلجة بالعربية");
+      assert.equal(manifest.name, "Stremio Arabic Addon | Bechir");
+      assert.deepEqual(manifest.idPrefixes, ["src", "demo_", "eishq_", "krmzi_"]);
     } finally {
       if (savedEnv === undefined) delete process.env.SOURCES_JSON;
       else process.env.SOURCES_JSON = savedEnv;
