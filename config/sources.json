@@ -6,7 +6,18 @@
       "baseUrl": "https://tunflix-tv.vercel.app",
       "blogUrl": "https://ttunflix.blogspot.com",
       "watchBlogUrl": "https://tunflixmovie.blogspot.com",
-      "onlyArabicTunisian": true
+      "onlyArabicTunisian": true,
+      "countryFilter": "tn"
+    },
+    {
+      "name": "Eishq (تركي مدبلج)",
+      "type": "eishq",
+      "baseUrl": "https://z.eishq.net"
+    },
+    {
+      "name": "Krmzi (تركي مترجم)",
+      "type": "krmzi",
+      "baseUrl": "https://krmzi.org"
     }
   ]
 }
